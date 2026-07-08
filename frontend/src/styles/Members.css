@@ -1,0 +1,57 @@
+.member-form{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:15px;
+
+margin:20px 0;
+
+}
+
+.member-form select{
+
+padding:10px;
+
+}
+
+.member-form button{
+
+background:#1976d2;
+
+color:white;
+
+border:none;
+
+cursor:pointer;
+
+}
+
+table{
+
+width:100%;
+
+margin-top:20px;
+
+border-collapse:collapse;
+
+background:white;
+
+}
+
+th,td{
+
+padding:12px;
+
+border:1px solid #ddd;
+
+}
+
+th{
+
+background:#1976d2;
+
+color:white;
+
+}
